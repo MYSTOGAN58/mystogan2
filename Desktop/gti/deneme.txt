@@ -10,3 +10,4 @@ for i in {1..10}; do
   git commit -m "Hızlı Commit #$i"
 doneBu, 1. commit. Hızlı deneme.
 Bu, 2. commit. Hızlı deneme.
+Bu, 3. commit. Hızlı deneme.
