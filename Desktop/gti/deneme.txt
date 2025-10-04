@@ -16,3 +16,4 @@ Bu, 5. commit. Hızlı deneme.
 Bu, 6. commit. Hızlı deneme.
 Bu, 7. commit. Hızlı deneme.
 Bu, 8. commit. Hızlı deneme.
+Bu, 9. commit. Hızlı deneme.
