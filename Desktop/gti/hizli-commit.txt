@@ -1,1 +1,2 @@
 Bu, 1. commit denemesidir.
+Bu, 2. commit denemesidir.
