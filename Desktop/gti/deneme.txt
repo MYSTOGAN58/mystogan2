@@ -1,0 +1,11 @@
+# 1'den 10'a kadar döngü kurar.
+for i in {1..10}; do
+  # deneme.txt dosyasına $i. commit yazısını ekler.
+  echo "Bu, $i. commit. Hızlı deneme." >> deneme.txt
+  
+  # Değişikliği kaydetmeye hazırlar (Staging).
+  git add .
+  
+  # Değişikliği kalıcı olarak kaydeder (Commit).
+  git commit -m "Hızlı Commit #$i"
+doneBu, 1. commit. Hızlı deneme.
