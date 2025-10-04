@@ -7,3 +7,4 @@ Bu, 6. commit denemesidir.
 Bu, 7. commit denemesidir.
 Bu, 8. commit denemesidir.
 Bu, 9. commit denemesidir.
+Bu, 10. commit denemesidir.
